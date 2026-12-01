@@ -1,11 +1,11 @@
-# Hola, soy Oliv4 
+# Hola, soy Marco
 
 Estudiante de **2.º de Desarrollo de Aplicaciones Multiplataforma (DAM)** en Madrid. Me gusta construir aplicaciones completas que se puedan usar de verdad: de escritorio, web y con interacción natural (cámara, gestos y voz).
 
-- 🔭 Ahora mismo: experiencias **3D interactivas en el navegador** controladas con la mano y una aplicación web de **mural de fotos con moderación**
-- 🌱 Aprendiendo: desarrollo de interfaces, 3D en la web y **ciberseguridad** (iniciándome por mi cuenta)
-- 🎯 Busco: **prácticas (FCT)** como desarrollador
-- 📫 Contacto: [![LinkedIn](https://img.shields.io/badge/LinkedIn-Marco_Oliva_Nieto-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marco-oliva-nieto-5320683aa/)
+- Ahora mismo: experiencias **3D interactivas en el navegador** controladas con la mano y una aplicación web de **mural de fotos con moderación**
+- Aprendiendo: desarrollo de interfaces, 3D en la web y **ciberseguridad** (iniciándome por mi cuenta)
+- Busco: **prácticas (FCT)** como desarrollador
+- Contacto: [![LinkedIn](https://img.shields.io/badge/LinkedIn-Marco_Oliva_Nieto-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marco-oliva-nieto-5320683aa/)
 
 ##  Proyectos destacados
 
