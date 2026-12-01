@@ -3,7 +3,7 @@
 Estudiante de **2.º de Desarrollo de Aplicaciones Multiplataforma (DAM)** en Madrid. Lo que más me gusta es la inteligencia artificial y la ciberseguridad, y mientras tanto aprendo programando proyectos de todo tipo.
 
 - Ahora mismo: **practicando con proyectos de clase, como una web de mural de fotos y una escena 3D que se maneja con la mano**
-- Aprendiendo: desarrollo de interfaces, 3D en la web y **ciberseguridad** (iniciándome por mi cuenta)
+- Aprendiendo: desarrollo de interfaces en clase y, por mi cuenta, inteligencia artificial y ciberseguridad
 - Busco: **prácticas (FCT)** como desarrollador
 - Contacto: [![LinkedIn](https://img.shields.io/badge/LinkedIn-Marco_Oliva_Nieto-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marco-oliva-nieto-5320683aa/)
 
