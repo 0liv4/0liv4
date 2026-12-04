@@ -9,11 +9,11 @@ Estudiante de **2.º de Desarrollo de Aplicaciones Multiplataforma (DAM)** en Ma
 
 ##  Proyectos destacados
 
-| Proyecto | Qué es | Tecnologías |
-|:---:|---|:---:|
-| [**Shinobi 3D**](https://github.com/0liv4/shinobi-3d) · [▶️ Demo](https://0liv4.github.io/shinobi-3d/) | Escena 3D en el navegador que se controla con gestos de la mano delante de la webcam: invoca un Sharingan y una katana. Detección estable de gestos en un Web Worker. | HTML · JavaScript · A-Frame · MediaPipe Hands |
-| [**Mural JM**](https://github.com/0liv4/mural_jm) | Aplicación web de mural de fotos para eventos: los asistentes suben fotos desde el móvil, un panel de administración las modera y una pantalla las muestra en directo. | PHP · JavaScript · MySQL · HTML · CSS |
-| [**Visualizador de algoritmos**](https://github.com/0liv4/visualizador-algoritmos) | Programa que muestra animados los algoritmos de ordenación (burbuja, inserción, merge, quicksort) y de búsqueda de caminos (BFS, voraz, A*) sobre una cuadrícula en la que dibujas los muros. Cada algoritmo es un generador, separado de la interfaz, y tiene tests. | Python · pygame · pytest |
+| Proyecto | Tecnologías |
+|:---:|:---:|
+| [**Shinobi 3D**](https://github.com/0liv4/shinobi-3d) · [▶️ Demo](https://0liv4.github.io/shinobi-3d/) | HTML · JavaScript · A-Frame · MediaPipe Hands |
+| [**Mural JM**](https://github.com/0liv4/mural_jm) | PHP · JavaScript · MySQL · HTML · CSS |
+| [**Visualizador de algoritmos**](https://github.com/0liv4/visualizador-algoritmos) | Python · pygame · pytest |
 
 ##  Tecnologías
 
